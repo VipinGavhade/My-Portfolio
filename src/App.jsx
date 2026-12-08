@@ -110,8 +110,8 @@ function Transition() {
 }
 
 function DownloadResumeButton({
-  href = '/resume.pdf',
-  fileName = 'resume.pdf'
+  href = '/Vipin_Gavhade_Resume.pdf',
+  fileName = 'Vipin_Gavhade_Resume.pdf'
 }) {
   const [state, setState] = useState('idle');
 
